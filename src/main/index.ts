@@ -22,7 +22,7 @@ function createWindow() {
     mainWindow.loadURL('http://localhost:3000');
     mainWindow.webContents.openDevTools();
   } else {
-    mainWindow.loadFile(path.join(__dirname, '../renderer/out/index.html'));
+    mainWindow.loadFile(path.join(__dirname, '../../out/index.html'));
   }
 
   mainWindow.once('ready-to-show', () => {

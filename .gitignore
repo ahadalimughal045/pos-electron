@@ -14,6 +14,7 @@
 
 # Electron Main TS Compilation output
 /dist/
+/dist-app/
 /release/
 
 # Testing & Coverage
